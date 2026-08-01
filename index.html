@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="https://cdn.iconscout.com/icon/free/png-256/free-weather-191-461610.png?f=webp">
+</head>
+<body>
+    <div class="app-shell">
+        <div class="weather-app">
+
+            <!-- search form section -->
+            <div class="search-form">
+                <input class="city-input" type="text" placeholder="Search for a city">
+                <button id="searchButton" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- city and date section -->
+            <div class="city-date-section">
+                <h1 class="city">Solihull</h1>
+                <p class="date">Sunday, 28 April</p>
+            </div>
+
+            <!-- Temperature information section -->
+            <div class="temperature-info">
+                <div class="temp-row">
+                    <div class="temp">17°</div>
+                    <div class="description">
+                        <img class="weather_icon" src="" alt="">
+                        <span class="description-text">sunny</span>
+                    </div>
+                </div>
+                <p class="feels-like">Feels like <span class="feels-like-value">--°</span> <em>(estimated)</em></p>
+            </div>
+
+            <!-- Hourly preview strip (illustrative only — not live forecast data) -->
+            <div class="hourly-section">
+                <div class="section-label">Outlook preview <span class="tag">estimated</span></div>
+                <div class="hourly-strip">
+                    <div class="hour-tile">
+                        <span class="hour-label">Now</span>
+                        <span class="hour-icon">☀️</span>
+                        <span class="hour-temp hour-temp-0">--°</span>
+                    </div>
+                    <div class="hour-tile">
+                        <span class="hour-label">+1h</span>
+                        <span class="hour-icon">🌤️</span>
+                        <span class="hour-temp hour-temp-1">--°</span>
+                    </div>
+                    <div class="hour-tile">
+                        <span class="hour-label">+2h</span>
+                        <span class="hour-icon">🌤️</span>
+                        <span class="hour-temp hour-temp-2">--°</span>
+                    </div>
+                    <div class="hour-tile">
+                        <span class="hour-label">+3h</span>
+                        <span class="hour-icon">⛅</span>
+                        <span class="hour-temp hour-temp-3">--°</span>
+                    </div>
+                    <div class="hour-tile">
+                        <span class="hour-label">+4h</span>
+                        <span class="hour-icon">⛅</span>
+                        <span class="hour-temp hour-temp-4">--°</span>
+                    </div>
+                    <div class="hour-tile">
+                        <span class="hour-label">+5h</span>
+                        <span class="hour-icon">☁️</span>
+                        <span class="hour-temp hour-temp-5">--°</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional information section -->
+            <div class="additional-info">
+                <div class="section-label">Air conditions</div>
+                <div class="conditions-grid">
+                    <div class="condition-tile">
+                        <svg class="condition-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M2 8h11a3 3 0 1 0-3-3"></path>
+                            <path d="M2 16h15a3 3 0 1 1-3 3"></path>
+                        </svg>
+                        <div>
+                            <h3 class="Wind-speed">4 km/h</h3>
+                            <p class="tile-label">Wind</p>
+                        </div>
+                    </div>
+                    <div class="condition-tile">
+                        <svg class="condition-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2s6 7 6 12a6 6 0 0 1-12 0c0-5 6-12 6-12z"></path>
+                        </svg>
+                        <div>
+                            <h3 class="humidity">45%</h3>
+                            <p class="tile-label">Humidity</p>
+                        </div>
+                    </div>
+                    <div class="condition-tile">
+                        <svg class="condition-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="9"></circle>
+                            <path d="M12 7v5l3 3"></path>
+                        </svg>
+                        <div>
+                            <h3 class="pressure">656 hPa</h3>
+                            <p class="tile-label">Pressure</p>
+                        </div>
+                    </div>
+                    <div class="condition-tile">
+                        <svg class="condition-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.2" y1="4.2" x2="5.6" y2="5.6"></line>
+                            <line x1="18.4" y1="18.4" x2="19.8" y2="19.8"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.2" y1="19.8" x2="5.6" y2="18.4"></line>
+                            <line x1="18.4" y1="5.6" x2="19.8" y2="4.2"></line>
+                        </svg>
+                        <div>
+                            <h3 class="uv-index">--</h3>
+                            <p class="tile-label">UV index <em>(est.)</em></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
